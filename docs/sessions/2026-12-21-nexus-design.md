@@ -46,13 +46,13 @@ Blueprint first:
 ## ✅ Decisions
 
 - 2026-12-21 — Session named **Nexus Design**, with notes kept in `docs/sessions/`.
-- 2026-12-21 — **NeXuS will have three operating modes.** *(Names and details still to come from hackenstacks.)*
+- 2026-12-21 — **NeXuS will have three operating modes.** *(Mode 1 defined; modes 2 and 3 to come.)*
 
 ## 🎛️ Operating modes
 
 | # | Mode | What it's for | What runs | Notes |
 |---|------|---------------|-----------|-------|
-| 1 | _tbd_ | | | |
+| 1 | **Command** | CLI only: no graphical desktop | [kmscon](https://github.com/Aetf/kmscon) (console in place of the old Linux text console) + tmux | Claude's reading, not confirmed: boots straight to a console, and the NeXuS tools (launch / status / doctor) run in tmux panes |
 | 2 | _tbd_ | | | |
 | 3 | _tbd_ | | | |
 
@@ -60,3 +60,4 @@ Blueprint first:
 
 - **2026-12-21** — Read the README. Listed what's missing and what needs fixing. Asked whether this is the blueprint or the look. Started these notes.
 - **2026-12-21** — hackenstacks decided NeXuS gets **three operating modes**. Waiting on what they are.
+- **2026-12-21** — Mode 1 = **Command**: CLI only, running on kmscon + tmux.
