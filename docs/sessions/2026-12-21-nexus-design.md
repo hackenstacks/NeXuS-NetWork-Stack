@@ -46,7 +46,17 @@ Blueprint first:
 ## ✅ Decisions
 
 - 2026-12-21 — Session named **Nexus Design**, with notes kept in `docs/sessions/`.
+- 2026-12-21 — **NeXuS will have three operating modes.** *(Names and details still to come from hackenstacks.)*
+
+## 🎛️ Operating modes
+
+| # | Mode | What it's for | What runs | Notes |
+|---|------|---------------|-----------|-------|
+| 1 | _tbd_ | | | |
+| 2 | _tbd_ | | | |
+| 3 | _tbd_ | | | |
 
 ## 📝 Log
 
 - **2026-12-21** — Read the README. Listed what's missing and what needs fixing. Asked whether this is the blueprint or the look. Started these notes.
+- **2026-12-21** — hackenstacks decided NeXuS gets **three operating modes**. Waiting on what they are.
