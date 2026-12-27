@@ -46,18 +46,28 @@ Blueprint first:
 ## ✅ Decisions
 
 - 2026-12-21 — Session named **Nexus Design**, with notes kept in `docs/sessions/`.
-- 2026-12-21 — **NeXuS will have three operating modes.** *(Mode 1 defined; modes 2 and 3 to come.)*
+- 2026-12-21 — **NeXuS will have three operating modes.** *(All three defined. Names still open: hackenstacks picks them, and NeXuS names are mythological.)*
 
 ## 🎛️ Operating modes
 
 | # | Mode | What it's for | What runs | Notes |
 |---|------|---------------|-----------|-------|
-| 1 | **Command** | CLI only: no graphical desktop | [kmscon](https://github.com/Aetf/kmscon) (console in place of the old Linux text console) + tmux | Claude's reading, not confirmed: boots straight to a console, and the NeXuS tools (launch / status / doctor) run in tmux panes |
-| 2 | _tbd_ | | | |
-| 3 | _tbd_ | | | |
+| 1 | **Command** *(working name)* | CLI only: no graphical desktop | [kmscon](https://github.com/Aetf/kmscon) (console in place of the old Linux text console) + tmux | Claude's reading, not confirmed: boots straight to a console, and the NeXuS tools (launch / status / doctor) run in tmux panes |
+| 2 | _name tbd_ | Wayland terminal workspace | labwc + foot + **tmux** (not tuios). DankMaterialShell off. Optional kiosk variant: cage + foot, one fullscreen terminal or browser | greetd sessions in `hackenstacks/nexus-greeter`: "NeXuS TUI" and "NeXuS Terminal" |
+| 3 | _name tbd_ | Riced desktop | labwc + DankMaterialShell (`dms run`), matugen dynamic theming, JetBrains Mono, DMS plugins dankSystemDoctor and dmsAgent | greetd session "NeXuS Desktop" ("NeXuS labwc" runs the same stack) |
+
+**Where modes 2 and 3 came from:** hackenstacks confirmed them in a Claude Duet session on 2026-12-27, drawing on NeXuS core fossil v2 (2026-12-16), COMPASS r2 and the nexus-greeter README. Correction they made there: mode 2 uses tmux, not tuios.
+
+**Name of mode 1:** on the 2026-12-21 voice call, an unverified speaker said "First mode is command." Treat "Command" as a working name until hackenstacks confirms it or picks a mythological one.
+
+### ❓ Still open about modes
+- **Names** for all three: hackenstacks's call.
+- **Hydra profiles** (Ghost, Shadow, Recon, Stealth, Open) **and SOS mode:** Claude's reading, not confirmed, is that these are network postures that can run under any of the three modes, not modes themselves.
+- **Loose end in another repo:** the "NeXuS TUI" `.desktop` comment in `nexus-greeter` still says tuios. Not touched; it's outside this repo.
 
 ## 📝 Log
 
 - **2026-12-21** — Read the README. Listed what's missing and what needs fixing. Asked whether this is the blueprint or the look. Started these notes.
 - **2026-12-21** — hackenstacks decided NeXuS gets **three operating modes**. Waiting on what they are.
 - **2026-12-21** — Mode 1 = **Command**: CLI only, running on kmscon + tmux.
+- **2026-12-27** — Added modes 2 (labwc + foot + tmux, optional cage kiosk) and 3 (labwc + DankMaterialShell riced desktop), which hackenstacks confirmed in Claude Duet. Names still open.
