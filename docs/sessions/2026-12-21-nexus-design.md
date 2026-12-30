@@ -46,7 +46,7 @@ Blueprint first:
 ## ✅ Decisions
 
 - 2026-12-21 — Session named **Nexus Design**, with notes kept in `docs/sessions/`.
-- 2026-12-30 — **Hydra profiles are independent of the modes**: any profile runs under any mode.
+- 2026-12-30 — **Hydra profiles are threat models**, independent of the modes: any profile runs under any mode.
 - 2026-12-27 — Mode names: **NeXuS-CLI**, **NeXuS-Terminal**, **NeXuS-Desktop**.
 - 2026-12-21 — **NeXuS will have three operating modes.** *(All three defined and named by hackenstacks on 2026-12-27.)*
 
@@ -64,10 +64,20 @@ Blueprint first:
 
 ### 🐍 Hydra profiles: separate from the modes
 
-**Decided 2026-12-30:** the Hydra profiles (Ghost, Shadow, Recon, Stealth, Open) are network postures, not modes. Any profile can run under any of the three modes.
+**Decided 2026-12-30:** the Hydra profiles (Ghost, Shadow, Recon, Stealth, Open) are **threat models**, not modes. Each one answers "who am I protecting against right now?" and sets the networks to match. Any profile can run under any of the three modes.
 
 - **What this means for the build:** the networking layer (containers, routing, profiles) gets built **once** and doesn't care which mode is running. Each mode only decides how you *see and control* it: tmux panes in NeXuS-CLI and NeXuS-Terminal, DankMaterialShell widgets in NeXuS-Desktop.
 - **Combinations:** 3 modes × 5 profiles = 15.
+- **Ties into an earlier finding:** the README promises more anonymity than the stack can deliver. With a threat model per profile, each profile can state plainly what it protects against and what it doesn't. That replaces the blanket "Truly anonymous" line.
+
+| Profile | Protects against (adversary) | Networks on | Blocks / allows | What it does **not** protect against |
+|---|---|---|---|---|
+| Ghost | _tbd_ | | | |
+| Shadow | _tbd_ | | | |
+| Recon | _tbd_ | | | |
+| Stealth | _tbd_ | | | |
+| Open | _tbd_ | | | |
+| SOS | _tbd_ | | | |
 
 ### ❓ Still open about modes
 - **SOS:** hackenstacks said "Ghost and others" can run under any mode. Claude assumes SOS works the same way. Not confirmed.
@@ -82,3 +92,4 @@ Blueprint first:
 - **2026-12-27** — Added modes 2 (labwc + foot + tmux, optional cage kiosk) and 3 (labwc + DankMaterialShell riced desktop), which hackenstacks confirmed in Claude Duet. Names still open.
 - **2026-12-27** — hackenstacks named the modes NeXuS-CLI, NeXuS-Terminal and NeXuS-Desktop. Hydra profiles / SOS question still open.
 - **2026-12-30** — hackenstacks confirmed the Hydra profiles run under any mode. Networking is a single layer shared by all three modes.
+- **2026-12-30** — hackenstacks: the Hydra profiles are threat models. Added a profile table to fill in.
