@@ -46,6 +46,7 @@ Blueprint first:
 ## ✅ Decisions
 
 - 2026-12-21 — Session named **Nexus Design**, with notes kept in `docs/sessions/`.
+- 2026-12-30 — **Hydra profiles are independent of the modes**: any profile runs under any mode.
 - 2026-12-27 — Mode names: **NeXuS-CLI**, **NeXuS-Terminal**, **NeXuS-Desktop**.
 - 2026-12-21 — **NeXuS will have three operating modes.** *(All three defined and named by hackenstacks on 2026-12-27.)*
 
@@ -61,8 +62,16 @@ Blueprint first:
 
 **Names:** hackenstacks picked NeXuS-CLI, NeXuS-Terminal and NeXuS-Desktop in Claude Duet on 2026-12-27. NeXuS-CLI replaces the earlier working name "Command".
 
+### 🐍 Hydra profiles: separate from the modes
+
+**Decided 2026-12-30:** the Hydra profiles (Ghost, Shadow, Recon, Stealth, Open) are network postures, not modes. Any profile can run under any of the three modes.
+
+- **What this means for the build:** the networking layer (containers, routing, profiles) gets built **once** and doesn't care which mode is running. Each mode only decides how you *see and control* it: tmux panes in NeXuS-CLI and NeXuS-Terminal, DankMaterialShell widgets in NeXuS-Desktop.
+- **Combinations:** 3 modes × 5 profiles = 15.
+
 ### ❓ Still open about modes
-- **Hydra profiles** (Ghost, Shadow, Recon, Stealth, Open) **and SOS mode:** Claude's reading, not confirmed, is that these are network postures that can run under any of the three modes, not modes themselves.
+- **SOS:** hackenstacks said "Ghost and others" can run under any mode. Claude assumes SOS works the same way. Not confirmed.
+- **What each Hydra profile does:** which networks it turns on and what it blocks. The definitions live in COMPASS / the NeXuS core fossil, which this session can't see.
 - **Loose end in another repo:** the "NeXuS TUI" `.desktop` comment in `nexus-greeter` still says tuios. Not touched; it's outside this repo.
 
 ## 📝 Log
@@ -72,3 +81,4 @@ Blueprint first:
 - **2026-12-21** — Mode 1 = **Command**: CLI only, running on kmscon + tmux.
 - **2026-12-27** — Added modes 2 (labwc + foot + tmux, optional cage kiosk) and 3 (labwc + DankMaterialShell riced desktop), which hackenstacks confirmed in Claude Duet. Names still open.
 - **2026-12-27** — hackenstacks named the modes NeXuS-CLI, NeXuS-Terminal and NeXuS-Desktop. Hydra profiles / SOS question still open.
+- **2026-12-30** — hackenstacks confirmed the Hydra profiles run under any mode. Networking is a single layer shared by all three modes.
